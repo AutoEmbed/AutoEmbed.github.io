@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>AutoEmbed</title>
+<style>
+:root{--ink:#10202b;--soft:#566570;--line:#d9e0e4;--bg:#f4f7f8;--teal:#07798f;--deep:#0c1c26}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.w{max-width:1120px;margin:auto;padding:0 28px}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:68px}nav b{font-size:19px;letter-spacing:-.01em}
+nav div div a{margin-left:28px;color:var(--soft);font-size:15px}nav div div a:hover{color:var(--ink)}
+.hero{padding:72px 0 0}h1{font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-.035em;font-weight:600;max-width:15ch;text-wrap:balance}
+.hero p{font-size:20px;color:var(--soft);max-width:44ch;margin:22px 0 30px}
+.go{display:inline-block;background:var(--teal);color:#fff;padding:14px 28px;border-radius:10px;font-weight:600}.go:hover{background:#065f70}
+.stage{margin-top:60px;background:linear-gradient(var(--bg) 42%,var(--deep) 42%)}
+.stage img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #2b3f4b}
+.dark{background:var(--deep);color:#eaf1f4;padding:84px 0 96px}
+h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.025em;line-height:1.15;font-weight:600;margin-bottom:34px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.th{position:relative;display:block;border-radius:12px;overflow:hidden;margin-bottom:14px}.th img{display:block;width:100%;height:auto;transition:transform .4s}
+.th svg{position:absolute;inset:0;margin:auto;width:52px;fill:#fff}.th svg path{fill:var(--deep)}.vid:hover img{transform:scale(1.04)}.vid b{font-weight:600}
+section{padding:92px 0}
+dl{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}dl div{border-top:1px solid var(--line);padding:18px 0 22px}dt{font-weight:600}dd{margin:2px 0 0;color:var(--soft);font-size:15.5px}
+.lead{color:var(--soft);max-width:56ch;margin:-20px 0 34px}
+#download{background:#fff;border-block:1px solid var(--line)}
+.dl{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;padding:24px 24px 22px;transition:border-color .2s}.dl:hover{border-color:var(--teal)}
+.dl b{font-size:18px;font-weight:600}.dl span{color:var(--soft);font-size:15px}.dl i{font-style:normal;font-weight:600;color:var(--teal);margin-top:26px}
+.need{margin-top:26px;color:var(--soft);font-size:15.5px}.need a,.paper a{color:var(--teal);font-weight:600}
+.paper p{max-width:64ch}.paper p+p{margin-top:12px;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.g3,dl{grid-template-columns:1fr}nav div div a{margin-left:16px}.hero{padding-top:40px}section{padding:64px 0}.dark{padding:60px 0 68px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>AutoEmbed</b><div><a href="#Demo">Demos</a><a href="#Hardware">Hardware</a><a href="#download">Get the app</a></div></div></nav>
+<header class="hero"><div class="w"><h1>Describe the task. Run it on the board.</h1><p>AutoEmbed is a desktop app that turns a plain description into working firmware for your embedded hardware.</p><a class="go" href="#Demo">Watch the demos</a></div>
+<div class="stage"><div class="w"><img src="img/app.webp" width="1400" height="900" alt="The AutoEmbed app showing generated firmware for a temperature sensor and a display"></div></div></header>
+<div class="dark" id="Demo"><div class="w"><h2>Built with AutoEmbed</h2><div class="g3"><a class="vid" href="https://www.youtube.com/watch?v=upFCZ8X9dnI"><span class="th"><img src="img/demo-env.webp" alt="" width="720" height="405" loading="lazy"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 15.5v17l14-8.5z"/></svg></span><b>Environmental monitoring</b></a><a class="vid" href="https://www.youtube.com/watch?v=_ySeOYEzsjk"><span class="th"><img src="img/demo2.webp" alt="" width="720" height="405" loading="lazy"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 15.5v17l14-8.5z"/></svg></span><b>Remote fan control</b></a><a class="vid" href="https://www.youtube.com/watch?v=JY7V_TtOXnU"><span class="th"><img src="img/demo3.webp" alt="" width="720" height="405" loading="lazy"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 15.5v17l14-8.5z"/></svg></span><b>Obstacle-avoiding car</b></a></div></div></div>
+<section id="Hardware"><div class="w"><h2>Works with the parts you already have</h2><p class="lead">71 tested modules on Arduino Uno, STM32 Nucleo, Raspberry Pi Pico and ESP32.</p><dl><div><dt>Temperature and humidity</dt><dd>DHT11, DHT20, DHT22, SHT31, SHT40, SHT41, SHT45, SI7021, DS18B20, LM35, LM75, MLX90614</dd></div><div><dt>Pressure and air</dt><dd>BME280, BME680, BMP180, BMP280, MS5611, SGP30, SGP40, MQ series</dd></div><div><dt>Light and color</dt><dd>BH1750, LTR303, LTR329, LTR390, TCS34725, APDS-9960</dd></div><div><dt>Motion and distance</dt><dd>MPU6050, MPU9250, ADXL345, ADXL362, HMC5883L, QMC5883L, AS5600, VL53L0X, HC-SR04, PIR</dd></div><div><dt>Displays</dt><dd>SSD1306, SH1106, SSD1331, SSD1351, ILI9163, ST7735, ILI9341, MAX7219</dd></div><div><dt>Radio</dt><dd>RFM95, EBYTE E32, CC1101, nRF24L01, PN532</dd></div><div><dt>Control and storage</dt><dd>Relay, SG-90 servo, fan, buzzer, DS1307, DS3231, MicroSD</dd></div><div><dt>Signal and power</dt><dd>ADS1115, HX711, MCP4725, AD9833, AD9850, INA219, soil moisture</dd></div></dl></div></section>
+<section id="download"><div class="w"><h2>A new version is on the way</h2><p class="lead">Downloads are paused while we prepare it. To try AutoEmbed before then, get in touch.</p><a class="go" href="mailto:huanqi.yang@my.cityu.edu.hk?subject=AutoEmbed">Contact us</a></div></section>
+<section class="paper"><div class="w"><span id="Prompt"></span><span id="Example"></span><h2>Publication</h2><p><a href="https://doi.org/10.1145/3774906.3800466">AutoEmbed: LLM-driven Automated Software Development for Generic Embedded IoT Systems</a><br>Huanqi Yang, Mingzhe Li, Mingda Han, Zhenjiang Li, Weitao Xu. ACM SenSys 2026.</p><p>For the paper's appendix, write to <a href="mailto:huanqi.yang@my.cityu.edu.hk">the authors</a>.</p></div></section>
+<footer><div class="w">© 2026 AutoEmbed</div></footer>
+</body>
+</html>
